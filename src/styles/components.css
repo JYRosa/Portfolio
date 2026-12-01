@@ -399,3 +399,76 @@ main {
 .site-footer p {
   margin: 0;
 }
+
+/* ---------- Notice modal (상세 페이지 안내) ---------- */
+.notice-modal {
+  width: min(100% - 2 * var(--gutter), 28rem);
+  max-width: none;
+  max-height: calc(100% - 2 * var(--gutter));
+  margin: auto;
+  padding: 0;
+  overflow: auto;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  color: var(--color-text);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-lg);
+}
+
+.notice-modal[open] {
+  animation: notice-modal-in var(--duration-base) var(--ease-out);
+}
+
+.notice-modal::backdrop {
+  background: var(--color-backdrop);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+}
+
+.notice-modal-panel {
+  padding: var(--space-8);
+}
+
+.notice-modal h2 {
+  margin: 0 0 var(--space-3);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-tight);
+}
+
+.notice-modal-message {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+}
+
+.notice-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: var(--space-6);
+}
+
+/* 확인 버튼에는 → 아이콘을 쓰지 않음 */
+.notice-modal .button::after {
+  content: none;
+}
+
+/* 모달이 열려 있는 동안 뒤 페이지 스크롤 잠금 */
+html:has(.notice-modal[open]) {
+  overflow: hidden;
+}
+
+@keyframes notice-modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+}
+
+@media (max-width: 700px) {
+  .notice-modal-panel {
+    padding: var(--space-6);
+  }
+}

@@ -8,6 +8,12 @@ const projects = [
     summary:
       '임대차계약서 이미지에서 특약을 추출하고 판례 검색과 LLM 분석으로 위험도·근거·수정 권고를 제공하는 풀스택 AI 서비스',
     image: 'images/aegis-prop-main.png',
+    // 상세 페이지 진입 시 먼저 표시되는 안내 모달 (필요 없으면 삭제)
+    notice: {
+      title: 'RunPod Serverless 수정 작업 중',
+      message:
+        '현재 RunPod Serverless 환경을 수정하는 작업을 진행하고 있습니다. 작업이 끝날 때까지 서비스의 일부 기능이 원활하게 동작하지 않을 수 있습니다.',
+    },
     overview:
       '사용자가 전·월세 계약서 이미지를 업로드하면 PaddleOCR로 특약사항만 추출하고, 주택 임대차 판례를 검색해 LLM이 위험도를 분석합니다. 분석 결과는 위험도, 판단 근거, 관련 법률·판례, 수정 권고사항으로 구조화하며 사용자별 이력으로 저장합니다.',
     problem:
@@ -131,6 +137,12 @@ const projects = [
     id: 'spring-blog',
     title: 'Spring Boot Blog',
     summary: 'Spring Boot 기반으로 구현한 웹 애플리케이션',
+    // 상세 페이지 진입 시 먼저 표시되는 안내 모달 (필요 없으면 삭제)
+    notice: {
+      title: '2026.12.10 업데이트 예정',
+      message:
+        '프로젝트 상세 내용을 정리하고 있습니다. 2026년 12월 10일에 업데이트될 예정입니다.',
+    },
     overview:
       '게시글과 사용자 데이터를 관리하는 기본적인 블로그 기능을 구현한 웹 애플리케이션입니다.',
     problem: placeholderText,
@@ -156,8 +168,8 @@ const projects = [
     results: [placeholderText],
     improvements: [placeholderText],
     links: {
-      github: 'https://github.com/username/spring-blog',
-      link: 'https://example.com/spring-blog',
+      github: 'https://github.com/JYRosa/blogdb',
+      link: 'https://github.com/JYRosa/blogdb',
     },
   },
 ]

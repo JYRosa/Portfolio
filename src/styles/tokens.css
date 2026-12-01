@@ -34,6 +34,7 @@
   --color-trail: rgb(99 102 241 / 0.12);
   --color-spotlight: rgb(79 70 229 / 0.06);
   --color-grid-line: rgb(67 56 202 / 0.08);
+  --color-backdrop: rgb(15 17 21 / 0.42);
 
   /* ---------- Color: image placeholder ---------- */
   --color-placeholder-base: #eef0fe;
@@ -152,6 +153,7 @@
     --color-trail: rgb(129 140 248 / 0.14);
     --color-spotlight: rgb(129 140 248 / 0.08);
     --color-grid-line: rgb(165 180 252 / 0.07);
+    --color-backdrop: rgb(0 0 0 / 0.62);
 
     --color-placeholder-base: #14162a;
     --color-placeholder-a: #2a2e6e;

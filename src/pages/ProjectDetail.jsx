@@ -1,5 +1,6 @@
 import { Link, useParams } from 'react-router-dom'
 import Footer from '../components/Footer.jsx'
+import NoticeModal from '../components/NoticeModal.jsx'
 import { getProjectById } from '../data/projects.js'
 import useScrollSpy from '../hooks/useScrollSpy.js'
 
@@ -73,6 +74,9 @@ function ProjectDetail() {
 
   return (
     <>
+      {project.notice && (
+        <NoticeModal key={project.id} notice={project.notice} />
+      )}
       <main id="main-content" className="project-detail">
         <header className="detail-header">
           <div className="container">
